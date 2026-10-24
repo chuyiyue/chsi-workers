@@ -4,10 +4,10 @@
   "name": "chsi-workers",
   "main": "src/index.js",
   "compatibility_date": "2026-10-01",
-  "account_id": "df9099b08aefcec67ce14c18f00c7b52",
+  "account_id": "b4d48bf1df46d3ead23002dee838719e",
   // KV / R2 必须显式写在每个 env 里：wrangler 的 env 不继承顶层 kv_namespaces / r2_buckets
   "kv_namespaces": [
-    { "binding": "KV", "id": "3916197cddd64ffd8dd2522e57c732c6" }
+    { "binding": "KV", "id": "17260099bfd84658ac949f30a7bb6853" }
   ],
   "r2_buckets": [
     { "binding": "R2", "bucket_name": "chsi-photos" }
@@ -23,7 +23,7 @@
       "name": "chsi-workers-staging",
       "vars": { "VERSION": "staging" },
       "kv_namespaces": [
-        { "binding": "KV", "id": "56e85c1ff56c41659c86747dfd9cedf5" }
+        { "binding": "KV", "id": "b515ba6c13d246a9bb6310836a75d991" }
       ],
       "r2_buckets": [
         { "binding": "R2", "bucket_name": "chsi-photos" }
@@ -33,7 +33,7 @@
       "name": "chsi-workers",
       "vars": { "VERSION": "prod" },
       "kv_namespaces": [
-        { "binding": "KV", "id": "3916197cddd64ffd8dd2522e57c732c6" }
+        { "binding": "KV", "id": "17260099bfd84658ac949f30a7bb6853" }
       ],
       "r2_buckets": [
         { "binding": "R2", "bucket_name": "chsi-photos" }
