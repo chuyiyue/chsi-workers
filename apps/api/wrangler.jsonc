@@ -19,16 +19,6 @@
     "directory": "./dist"
   },
   "env": {
-    "staging": {
-      "name": "chsi-workers-staging",
-      "vars": { "VERSION": "staging" },
-      "kv_namespaces": [
-        { "binding": "KV", "id": "b515ba6c13d246a9bb6310836a75d991" }
-      ],
-      "r2_buckets": [
-        { "binding": "R2", "bucket_name": "chsi-photos" }
-      ]
-    },
     "prod": {
       "name": "chsi-workers",
       "vars": { "VERSION": "prod" },
